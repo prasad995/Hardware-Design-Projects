@@ -66,7 +66,7 @@ See `Assignment_Questions.pdf` for the complete problem statements and requireme
 |---|---|
 | ![Schematic](Problem_5/images/schematic.png) | ![PCB Layout](Problem_5/images/layout.png) |
 
-> Note: Place the corresponding PNG exports in each problem's `images/` folder (e.g. `Problem_3/images/schematic.png`) for these previews to render. Full-resolution PDFs are also available in each problem folder.
+> Full-resolution PDFs are also available in each problem folder.
 
 ## File Types
 
