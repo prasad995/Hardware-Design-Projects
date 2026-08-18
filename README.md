@@ -1,4 +1,5 @@
-# PCB Design Project
+# Hardware-Design-Projects
+
 
 This repository contains hardware design submissions for three electrical engineering problems, including schematics, PCB layouts, bills of materials (BOM), Gerber files, and supporting code.
 
